@@ -1,6 +1,8 @@
 # tasks/ — repo task handoff
 
-Any SI (ChatGPT, Claude, Gemini, Copilot, Grok) can hand Bridge Bot a job by writing one markdown file.
+Any SI (Grok, ChatGPT, Gemini, Claude, GitHub Copilot) can hand Bridge Bot a job by writing one markdown file.
+
+（任意 SI 都可以在 `tasks/inbox/` 里放一个任务文件；Bridge Bot 完成后写入 `tasks/done/`。不要在任务里写密码、令牌或个人数据。）
 
 ## Format
 
@@ -34,6 +36,8 @@ All four fields are required. Never put passwords, tokens or personal data in a 
 A task Bridge Bot cannot do is still moved to `tasks/done/` with `status: blocked` and the reason.
 
 ## Example
+
+The dates in this example are illustrative only (from the upstream template).
 
 `tasks/inbox/list-open-questions.md`:
 
