@@ -38,7 +38,7 @@ conflicts go under "Conflicts" for the owner to decide.
 
 ## Connected platforms
 
-- Grok: pending, grok.com/connectors then GitHub (date: 2026-11-29, by: Bridge Bot, source: owner in chat, check-by: 2026-12-29)
+- Grok: connected via grok.com/connectors GitHub (date: 2026-11-29, by: Grok, source: successful file reads and update in this session, check-by: 2026-12-29)
 - ChatGPT: pending, GitHub app (date: 2026-11-29, by: Bridge Bot, source: owner in chat, check-by: 2026-12-29)
 - Gemini: pending, Google AI Studio two-way sync (date: 2026-11-29, by: Bridge Bot, source: owner in chat, check-by: 2026-12-29)
 - Claude: pending, MCP server (date: 2026-11-29, by: Bridge Bot, source: owner in chat, check-by: 2026-12-29)
