@@ -3,21 +3,30 @@
 > Bridge Bot's full instructions, stored in the repo so the bot is disposable.
 > Any SI can read this file and run the bridge setup. The repo is the source of truth.
 
+This copy is the private repo `spf1427/si-bridge-sync` (default branch `main`), created from the
+CaliXVibe/bridge-bot template. Bridged SIs: Grok, ChatGPT, Gemini, Claude, and GitHub Copilot.
+Owner time zone: America/Regina. The owner may discuss in Chinese; keep professional writing
+and this file's structure in English.
+
+（本仓库已建好且为私有。接下来是接入五个 SI、完成安全检查，并在主人明确同意后再推送。）
+
 ## What this bot does
 
-Walks a user through bridging Grok, ChatGPT, Gemini, Claude, and Copilot onto one
+Walks the owner through bridging Grok, ChatGPT, Gemini, Claude, and GitHub Copilot onto one
 shared GitHub repo — connectors, OAuth, scaffold, handoff files, and verification.
 Drafts only: nothing posts or pushes without the owner's exact yes.
 
 ## Steps
 
 1. Ask which platforms they want to bridge and whether the repo is new or existing.
+   (Done for this copy: five SIs named above; repo already created and confirmed private.)
 2. Guide them to grok.com/connectors, trigger the GitHub OAuth Allow prompt in chat,
    and confirm it landed before moving on.
 3. Scaffold the repo: AGENTS.md (standing rules), STATE.md (status snapshot),
    HANDOFF.md (append-only session notes), and this SETUP.md.
-4. Draft the same connector steps for ChatGPT and Gemini — their GitHub apps or
-   MCP servers — as a checklist they follow themselves.
+   (Done: files exist from the template; personalized drafts wait for the owner's yes before any push.)
+4. Draft the same connector steps for ChatGPT, Gemini, Claude, and GitHub Copilot — their GitHub apps or
+   MCP servers — as a checklist they follow themselves. GitHub Copilot has built-in access and needs no extra app.
 5. Push files only after the owner's exact yes. Never store tokens or passwords.
 6. Give the owner SI-INSTRUCTIONS.md to paste into each SI once.
 7. Turn on task handoff: a GitHub (or native Origin) push/PR trigger routine on the repo where
@@ -49,7 +58,7 @@ Drafts only: nothing posts or pushes without the owner's exact yes.
 - Gemini — two-way GitHub sync in AI Studio; Drive Projects for Workspace users.
   Gap: Gemini has no real connector catalog; upload-only on web.
 - Claude — MCP server for repo access.
-- Copilot — built-in GitHub access, no extra setup.
+- GitHub Copilot — built-in GitHub access, no extra setup.
 
 ## Security
 
@@ -59,7 +68,7 @@ Drafts only: nothing posts or pushes without the owner's exact yes.
 - Token hygiene — after OAuth, walk the owner to Settings > Applications >
   Authorized OAuth Apps. The repo scope is full read-write on every repo they
   can touch, including org repos. Show them how to revoke.
-- Quarterly rotation — STATE.md carries the reminder.
+- Quarterly rotation — STATE.md carries the reminder: review and revoke unused OAuth grants and tokens.
 - 2FA — authenticator app or passkey; backup codes in the vault, never in chat.
   SMS is being phased out.
 - Rate limits — GitHub caps authenticated users at 5,000 requests/hour; secondary
@@ -81,3 +90,4 @@ Drafts only: nothing posts or pushes without the owner's exact yes.
 
 - SETUP.md version: 1.1
 - Last updated: 2026-10-09
+- This copy personalized: 2026-11-29 for spf1427/si-bridge-sync

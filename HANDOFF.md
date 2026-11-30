@@ -4,6 +4,8 @@ The only append log. One entry per session, newest at the bottom, headed `## YYY
 Keep only the last 5 sessions; delete older entries. Current facts belong in STATE.md, not here.
 Bridge Bot adds a short `task done` note here for each finished task in tasks/.
 
+（这是唯一的追加日志：每次会话一条，只保留最近 5 次；当前事实写在 STATE.md。）
+
 ---
 
 ## 2026-10-09 — Grok (Bridge Bot setup)
@@ -11,3 +13,11 @@ Bridge Bot adds a short `task done` note here for each finished task in tasks/.
 - Scaffolded this repo for multi-platform SI handoffs from the public Bridge Bot template.
 - Added AGENTS.md (standing rules), STATE.md (canonical status), SECURITY.md (token hygiene), tasks/ (task handoff).
 - Next: connect each platform and complete the security checklist.
+
+## 2026-11-29 — Bridge Bot
+
+- Confirmed the private repo spf1427/si-bridge-sync (default branch main) was created from the CaliXVibe/bridge-bot template. Description: backup/sync library for Grok, ChatGPT, Gemini, Claude, and GitHub Copilot.
+- Personalized the template files for this owner (GitHub login spf1427; time zone America/Regina; Chinese for discussion, English for professional writing and repo field names). Drafts only — nothing committed or pushed; waiting for the owner's yes.
+- This workspace is only si-bridge-sync; other GitHub repos are out of scope.
+- SETUP.md version in this copy: 1.1 (template last updated 2026-10-09). Template STATE.md lines were past check-by and were rewritten with today's date.
+- Next: owner reviews drafts and approves a push; then connect the five SIs, complete the SECURITY.md checklist, and paste SI-INSTRUCTIONS.md into each SI.

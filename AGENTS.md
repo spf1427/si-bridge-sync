@@ -4,7 +4,17 @@ Instructions for any SI agent working in this repository.
 
 ## Purpose
 
-This repo is a shared workspace bridged across multiple SI platforms (Grok, ChatGPT, Gemini, Claude, Copilot). Any agent may read and write here. The repo is the single source of truth for handoffs.
+This repo is a shared workspace bridged across multiple SI platforms (Grok, ChatGPT, Gemini, Claude, GitHub Copilot). Any agent may read and write here. The repo is the single source of truth for handoffs.
+
+## This repo
+
+- Private workspace: `spf1427/si-bridge-sync` (default branch `main`).
+- Bridged SIs: Grok, ChatGPT, Gemini, Claude, GitHub Copilot.
+- Owner time zone: America/Regina. Use this zone when writing calendar dates in STATE.md and HANDOFF.md.
+- Language: the owner may discuss in Chinese; keep professional writing, file structure, and field names in English. Short Chinese notes in these files are welcome where they help.
+- Scope: work only in this repo. Do not change the owner's other GitHub repositories.
+
+（本仓库是主人的私有 SI 共享工作区；讨论可用中文，结构和专业写作用英文。时区为 America/Regina。只在本仓库工作。）
 
 ## Rules
 
@@ -46,7 +56,7 @@ If unsure, use the shorter period.
 - **ChatGPT:** GitHub app / connectors. Read and write repos.
 - **Gemini:** two-way GitHub sync in AI Studio; web version is upload-only.
 - **Claude:** GitHub via MCP server.
-- **Copilot:** built-in GitHub access.
+- **GitHub Copilot:** built-in GitHub access.
 - **Google Drive:** Grok, ChatGPT, Gemini (strongest on Gemini via Workspace).
 - **Notion:** Grok, ChatGPT.
 - **Linear:** Grok, ChatGPT.
