@@ -8,12 +8,6 @@ Bridge Bot adds a short `task done` note here for each finished task in tasks/.
 
 ---
 
-## 2026-10-09 — Grok (Bridge Bot setup)
-
-- Scaffolded this repo for multi-platform SI handoffs from the public Bridge Bot template.
-- Added AGENTS.md (standing rules), STATE.md (canonical status), SECURITY.md (token hygiene), tasks/ (task handoff).
-- Next: connect each platform and complete the security checklist.
-
 ## 2026-11-29 — Bridge Bot
 
 - Confirmed the private repo spf1427/si-bridge-sync (default branch main) was created from the CaliXVibe/bridge-bot template. Description: backup/sync library for Grok, ChatGPT, Gemini, Claude, and GitHub Copilot.
@@ -40,3 +34,9 @@ Bridge Bot adds a short `task done` note here for each finished task in tasks/.
 - Read AGENTS.md, STATE.md and HANDOFF.md before work.
 - No canonical STATE.md facts changed in this session.
 - No task submitted to Bridge Bot; no credentials or personal task details recorded.
+## 2026-11-30 — <chatgpt>
+
+- Read AGENTS.md, STATE.md and HANDOFF.md before work.
+- Completed a local read-only preflight; no canonical STATE.md facts changed.
+- Local installation is paused until an unfinished session is closed normally by the owner. No game/save changes applied.
+- No credentials, personal task details or Bridge Bot tasks recorded.
