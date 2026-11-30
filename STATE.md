@@ -12,7 +12,8 @@ conflicts go under "Conflicts" for the owner to decide.
 ## Owner and repo
 
 - Owner GitHub login: spf1427 (date: 2026-11-29, by: Bridge Bot, source: owner in chat, check-by: 2027-02-27)
-- Repo: spf1427/si-bridge-sync, private, default branch main, created from github.com/CaliXVibe/bridge-bot (date: 2026-11-29, by: Bridge Bot, source: GitHub repo metadata, check-by: 2027-02-27)
+- Repo: spf1427/si-bridge-sync, PUBLIC (owner chose 2026-11-29 so Gemini/AI Studio can read it), default branch main, created from github.com/CaliXVibe/bridge-bot (date: 2026-11-29, by: Bridge Bot, source: GitHub repo settings/ruleset, check-by: 2027-02-27)
+- Ruleset protect-main (id 28368922) is active on main, blocking force pushes and deletion, no bypass (date: 2026-11-29, by: Bridge Bot, source: GitHub repo settings/ruleset, check-by: 2027-02-27)
 - Time zone: America/Regina (date: 2026-11-29, by: Bridge Bot, source: owner in chat, check-by: 2027-02-27)
 - Languages: Chinese for discussion with the owner; English for professional writing and for structure/field names in this repo (date: 2026-11-29, by: Bridge Bot, source: owner in chat, check-by: 2027-02-27)
 - Scope: this repo is the SI bridge workspace only; do not change spf1427/steve or spf1427/backup (date: 2026-11-29, by: Bridge Bot, source: owner in chat, check-by: 2027-02-27)
@@ -30,7 +31,7 @@ conflicts go under "Conflicts" for the owner to decide.
 - Connect GitHub on each bridged SI: Grok, ChatGPT, Gemini, Claude, GitHub Copilot (date: 2026-11-29, by: Bridge Bot, source: SETUP.md and owner in chat, check-by: 2026-12-13)
 - Complete the security checklist in SECURITY.md (date: 2026-11-29, by: Bridge Bot, source: SECURITY.md, check-by: 2026-12-13)
 - Paste SI-INSTRUCTIONS.md into each SI's custom or project instructions (date: 2026-11-29, by: Bridge Bot, source: SI-INSTRUCTIONS.md, check-by: 2026-12-13)
-- Optional: branch protection on main, and a task-handoff trigger or schedule (date: 2026-11-29, by: Bridge Bot, source: SETUP.md, check-by: 2026-12-13)
+- Optional: a task-handoff trigger or schedule (date: 2026-11-29, by: Bridge Bot, source: SETUP.md, check-by: 2026-12-13)
 
 ## Quarterly rotation reminder
 
