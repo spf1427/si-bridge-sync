@@ -28,3 +28,9 @@ Bridge Bot adds a short `task done` note here for each finished task in tasks/.
 - Updated STATE.md Connected platforms: Grok now connected via grok.com/connectors GitHub (source: this session's successful reads and write).
 - No specific task was assigned in the setup message; standing by for work.
 - Ready to follow in-place STATE edits, append-only HANDOFF (last 5), and task handoff via tasks/inbox/.
+
+## 2026-11-29 — <chatgpt>
+
+- Inspected repository tree, authentication documentation and GitHub connector permissions.
+- Confirmed ChatGPT connector read/write access; updated STATE.md in dedicated commits.
+- No executable authentication code or workflows found on main. Connector token lifecycle and actual grant scope remain unverified.
