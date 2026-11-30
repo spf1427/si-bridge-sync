@@ -21,3 +21,10 @@ Bridge Bot adds a short `task done` note here for each finished task in tasks/.
 - This workspace is only si-bridge-sync; other GitHub repos are out of scope.
 - SETUP.md version in this copy: 1.1 (template last updated 2026-10-09). Template STATE.md lines were past check-by and were rewritten with today's date.
 - Next: owner reviews drafts and approves a push; then connect the five SIs, complete the SECURITY.md checklist, and paste SI-INSTRUCTIONS.md into each SI.
+
+## 2026-11-29 — Grok
+
+- Read AGENTS.md, STATE.md and HANDOFF.md per standing instructions.
+- Updated STATE.md Connected platforms: Grok now connected via grok.com/connectors GitHub (source: this session's successful reads and write).
+- No specific task was assigned in the setup message; standing by for work.
+- Ready to follow in-place STATE edits, append-only HANDOFF (last 5), and task handoff via tasks/inbox/.
