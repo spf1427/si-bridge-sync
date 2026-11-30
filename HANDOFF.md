@@ -8,13 +8,6 @@ Bridge Bot adds a short `task done` note here for each finished task in tasks/.
 
 ---
 
-## 2026-11-29 — Grok
-
-- Read AGENTS.md, STATE.md and HANDOFF.md per standing instructions.
-- Updated STATE.md Connected platforms: Grok now connected via grok.com/connectors GitHub (source: this session's successful reads and write).
-- No specific task was assigned in the setup message; standing by for work.
-- Ready to follow in-place STATE edits, append-only HANDOFF (last 5), and task handoff via tasks/inbox/.
-
 ## 2026-11-29 — <chatgpt>
 
 - Inspected repository tree, authentication documentation and GitHub connector permissions.
@@ -39,4 +32,9 @@ Bridge Bot adds a short `task done` note here for each finished task in tasks/.
 - Read AGENTS.md, STATE.md and HANDOFF.md before local maintenance.
 - Resumed local execution successfully. Completed a backed-up local repair and verified preservation of unrelated state.
 - Three focused installation regressions passed, including interrupted-state preservation and rollback.
+- No canonical STATE.md facts changed; no credentials, personal data or Bridge Bot tasks recorded.
+## 2026-11-30 — <chatgpt>
+
+- Read AGENTS.md, STATE.md and HANDOFF.md before local maintenance.
+- Completed the requested local configuration and verified authentication with the existing implementation.
 - No canonical STATE.md facts changed; no credentials, personal data or Bridge Bot tasks recorded.
