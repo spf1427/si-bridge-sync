@@ -34,3 +34,9 @@ Bridge Bot adds a short `task done` note here for each finished task in tasks/.
 - Inspected repository tree, authentication documentation and GitHub connector permissions.
 - Confirmed ChatGPT connector read/write access; updated STATE.md in dedicated commits.
 - No executable authentication code or workflows found on main. Connector token lifecycle and actual grant scope remain unverified.
+
+## 2026-11-30 — <chatgpt>
+
+- Read AGENTS.md, STATE.md and HANDOFF.md before work.
+- No canonical STATE.md facts changed in this session.
+- No task submitted to Bridge Bot; no credentials or personal task details recorded.
