@@ -19,15 +19,14 @@ conflicts go under "Conflicts" for the owner to decide.
 
 ## Status
 
-- Phase: private repo created from the Bridge template; personalized file drafts prepared and waiting for owner approval before any push (date: 2026-11-29, by: Bridge Bot, source: this setup session, check-by: 2026-12-13)
+- Phase: personalized files were pushed to main on 2026-11-29 (commits 45bad78, 98405ca, 1339a40) (date: 2026-11-29, by: Bridge Bot, source: GitHub commits on main, check-by: 2026-12-13)
 
 ## In progress
 
-- Personalized drafts of template files; nothing pushed or committed to GitHub yet (date: 2026-11-29, by: Bridge Bot, source: this setup session, check-by: 2026-12-13)
+- None (date: 2026-11-29, by: Bridge Bot, source: GitHub commits on main, check-by: 2026-12-13)
 
 ## Next steps
 
-- Owner reviews the personalized drafts and, if they look right, approves a push to this repo only (date: 2026-11-29, by: Bridge Bot, source: this setup session, check-by: 2026-12-13)
 - Connect GitHub on each bridged SI: Grok, ChatGPT, Gemini, Claude, GitHub Copilot (date: 2026-11-29, by: Bridge Bot, source: SETUP.md and owner in chat, check-by: 2026-12-13)
 - Complete the security checklist in SECURITY.md (date: 2026-11-29, by: Bridge Bot, source: SECURITY.md, check-by: 2026-12-13)
 - Paste SI-INSTRUCTIONS.md into each SI's custom or project instructions (date: 2026-11-29, by: Bridge Bot, source: SI-INSTRUCTIONS.md, check-by: 2026-12-13)
