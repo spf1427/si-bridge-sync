@@ -37,4 +37,5 @@ Bridge Bot adds a short `task done` note here for each finished task in tasks/.
 
 - Read AGENTS.md, STATE.md and HANDOFF.md before local maintenance.
 - Completed the requested local configuration and verified authentication with the existing implementation.
+- Added opt-in local currency replenishment, backed up the targeted save, and verified catalog ownership persistence after reopening.
 - No canonical STATE.md facts changed; no credentials, personal data or Bridge Bot tasks recorded.
