@@ -7,32 +7,45 @@ author SI in the message (`STATE: <change> [by <SI>]`), so git history is the au
 replaced line can simply be removed. A line past check-by is UNCONFIRMED: re-check it, give it a new date and source, commit that alone. Bridge Bot checks structure only; real
 conflicts go under "Conflicts" for the owner to decide.
 
+（这是唯一的权威状态文件：只原地改行，不要追加同一事实的第二个版本。过了 check-by 的行视为 UNCONFIRMED。）
+
+## Owner and repo
+
+- Owner GitHub login: spf1427 (date: 2026-11-29, by: Bridge Bot, source: owner in chat, check-by: 2027-02-27)
+- Repo: spf1427/si-bridge-sync, private, default branch main, created from github.com/CaliXVibe/bridge-bot (date: 2026-11-29, by: Bridge Bot, source: GitHub repo metadata, check-by: 2027-02-27)
+- Time zone: America/Regina (date: 2026-11-29, by: Bridge Bot, source: owner in chat, check-by: 2027-02-27)
+- Languages: Chinese for discussion with the owner; English for professional writing and for structure/field names in this repo (date: 2026-11-29, by: Bridge Bot, source: owner in chat, check-by: 2027-02-27)
+- Scope: this repo is the SI bridge workspace only; do not change spf1427/steve or spf1427/backup (date: 2026-11-29, by: Bridge Bot, source: owner in chat, check-by: 2027-02-27)
+
 ## Status
 
-- Phase: scaffolded, templates only (date: 2026-10-09, by: Grok, source: repo scaffold, check-by: 2026-10-23)
+- Phase: private repo created from the Bridge template; personalized file drafts prepared and waiting for owner approval before any push (date: 2026-11-29, by: Bridge Bot, source: this setup session, check-by: 2026-12-13)
 
 ## In progress
 
-- None yet (date: 2026-10-09, by: Grok, source: repo scaffold, check-by: 2026-10-23)
+- Personalized drafts of template files; nothing pushed or committed to GitHub yet (date: 2026-11-29, by: Bridge Bot, source: this setup session, check-by: 2026-12-13)
 
 ## Next steps
 
-- Connect GitHub on each bridged platform (date: 2026-10-09, by: Grok, source: SETUP.md, check-by: 2026-10-23)
-- Complete the security checklist in SECURITY.md (date: 2026-10-09, by: Grok, source: SECURITY.md, check-by: 2026-10-23)
-- File the first task in tasks/inbox/ (date: 2026-10-09, by: Grok, source: tasks/README.md, check-by: 2026-10-23)
+- Owner reviews the personalized drafts and, if they look right, approves a push to this repo only (date: 2026-11-29, by: Bridge Bot, source: this setup session, check-by: 2026-12-13)
+- Connect GitHub on each bridged SI: Grok, ChatGPT, Gemini, Claude, GitHub Copilot (date: 2026-11-29, by: Bridge Bot, source: SETUP.md and owner in chat, check-by: 2026-12-13)
+- Complete the security checklist in SECURITY.md (date: 2026-11-29, by: Bridge Bot, source: SECURITY.md, check-by: 2026-12-13)
+- Paste SI-INSTRUCTIONS.md into each SI's custom or project instructions (date: 2026-11-29, by: Bridge Bot, source: SI-INSTRUCTIONS.md, check-by: 2026-12-13)
+- Optional: branch protection on main, and a task-handoff trigger or schedule (date: 2026-11-29, by: Bridge Bot, source: SETUP.md, check-by: 2026-12-13)
 
 ## Quarterly rotation reminder
 
-- Next token review: 2027-01-09 (date: 2026-10-09, by: Grok, source: SECURITY.md, check-by: 2027-01-07)
+- Quarterly: review and revoke unused OAuth grants and tokens. Next review: 2027-02-27 (date: 2026-11-29, by: Bridge Bot, source: SECURITY.md, check-by: 2027-02-27)
 
 ## Connected platforms
 
-- Grok: pending, grok.com/connectors then GitHub (date: 2026-10-09, by: Grok, source: owner in chat, check-by: 2026-11-08)
-- ChatGPT: pending, GitHub app (date: 2026-10-09, by: Grok, source: owner in chat, check-by: 2026-11-08)
-- Gemini: pending, Google AI Studio two-way sync (date: 2026-10-09, by: Grok, source: owner in chat, check-by: 2026-11-08)
-- Claude: pending, MCP server (date: 2026-10-09, by: Grok, source: owner in chat, check-by: 2026-11-08)
-- Copilot: pending, built-in (date: 2026-10-09, by: Grok, source: owner in chat, check-by: 2026-11-08)
+- Grok: pending, grok.com/connectors then GitHub (date: 2026-11-29, by: Bridge Bot, source: owner in chat, check-by: 2026-12-29)
+- ChatGPT: pending, GitHub app (date: 2026-11-29, by: Bridge Bot, source: owner in chat, check-by: 2026-12-29)
+- Gemini: pending, Google AI Studio two-way sync (date: 2026-11-29, by: Bridge Bot, source: owner in chat, check-by: 2026-12-29)
+- Claude: pending, MCP server (date: 2026-11-29, by: Bridge Bot, source: owner in chat, check-by: 2026-12-29)
+- GitHub Copilot: pending, built-in (date: 2026-11-29, by: Bridge Bot, source: owner in chat, check-by: 2026-12-29)
 
 ## Conflicts
 
 Bridge Bot lists real conflicts here for the owner. Nobody else resolves them.
+（冲突只列在这里，由主人决定，其它 SI 不要自行裁决。）
