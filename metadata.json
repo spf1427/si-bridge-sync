@@ -1,0 +1,5 @@
+{
+  "name": "SI Bridge Sync",
+  "description": "Shared multi-SI workspace dashboard for spf1427/si-bridge-sync to inspect and manage STATE.md, HANDOFF.md, tasks, and platform instructions.",
+  "requestFramePermissions": []
+}
