@@ -40,3 +40,4 @@ Bridge Bot adds a short `task done` note here for each finished task in tasks/.
 - Added opt-in local currency replenishment, backed up the targeted save, and verified catalog ownership persistence after reopening.
 - No canonical STATE.md facts changed; no credentials, personal data or Bridge Bot tasks recorded.
 - Verified the requested local mod package and merged currency compatibility; isolated persistence and economy checks passed. Original saves were preserved; native gameplay remains untested.
+- Replaced the earlier local mod with the requested integration bundle after backing up affected files. Verified launcher hashes and isolated account compatibility; all saved database contents matched their backups. Native gameplay was not launched.
