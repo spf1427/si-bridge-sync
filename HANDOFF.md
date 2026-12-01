@@ -38,7 +38,8 @@ Bridge Bot adds a short `task done` note here for each finished task in tasks/.
 
 ## 2026-12-01 — <chatgpt>
 
-- Read AGENTS.md, STATE.md and HANDOFF.md before local upgrade preparation.
-- Verified the received upgrade package, backed up account data and located original donor files for replacing previous local mods.
-- Production installation remains unchanged; the required official package-manager executable is not yet available locally and automatic download/browser access is unavailable.
+- Read AGENTS.md, STATE.md and HANDOFF.md before local upgrade work.
+- Applied the requested local upgrade with the verified official package manager after backing up account data and preparing original donor files. Retained automatic recovery points and retired legacy addon-only files.
+- Recreated an inaccessible generated cache; bundled packages initialized without errors. Preserved account-specific currency compatibility; 46 focused tests and an isolated account migration check passed.
+- Original account databases matched their backups. Native gameplay remains untested; Windows denied the automatic normal-launch attempt, so the owner must launch normally.
 - No canonical STATE.md facts changed; no credentials, personal data or Bridge Bot tasks recorded.
