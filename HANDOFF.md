@@ -8,12 +8,6 @@ Bridge Bot adds a short `task done` note here for each finished task in tasks/.
 
 ---
 
-## 2026-11-29 — <chatgpt>
-
-- Inspected repository tree, authentication documentation and GitHub connector permissions.
-- Confirmed ChatGPT connector read/write access; updated STATE.md in dedicated commits.
-- No executable authentication code or workflows found on main. Connector token lifecycle and actual grant scope remain unverified.
-
 ## 2026-11-30 — <chatgpt>
 
 - Read AGENTS.md, STATE.md and HANDOFF.md before work.
@@ -41,3 +35,10 @@ Bridge Bot adds a short `task done` note here for each finished task in tasks/.
 - No canonical STATE.md facts changed; no credentials, personal data or Bridge Bot tasks recorded.
 - Verified the requested local mod package and merged currency compatibility; isolated persistence and economy checks passed. Original saves were preserved; native gameplay remains untested.
 - Replaced the earlier local mod with the requested integration bundle after backing up affected files. Verified launcher hashes and isolated account compatibility; all saved database contents matched their backups. Native gameplay was not launched.
+
+## 2026-12-01 — <chatgpt>
+
+- Read AGENTS.md, STATE.md and HANDOFF.md before local upgrade preparation.
+- Verified the received upgrade package, backed up account data and located original donor files for replacing previous local mods.
+- Production installation remains unchanged; the required official package-manager executable is not yet available locally and automatic download/browser access is unavailable.
+- No canonical STATE.md facts changed; no credentials, personal data or Bridge Bot tasks recorded.
