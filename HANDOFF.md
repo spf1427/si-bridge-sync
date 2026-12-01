@@ -43,3 +43,4 @@ Bridge Bot adds a short `task done` note here for each finished task in tasks/.
 - Recreated an inaccessible generated cache; bundled packages initialized without errors. Preserved account-specific currency compatibility; 46 focused tests and an isolated account migration check passed.
 - Original account databases matched their backups. Native gameplay remains untested; Windows denied the automatic normal-launch attempt, so the owner must launch normally.
 - No canonical STATE.md facts changed; no credentials, personal data or Bridge Bot tasks recorded.
+- Completed a read-only performance comparison. Logs show texture-streaming stalls and a later render-scale change; sustained battle FPS regression has not been isolated. No game settings or saves were modified.
