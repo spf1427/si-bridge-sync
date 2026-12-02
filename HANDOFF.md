@@ -44,3 +44,5 @@ Bridge Bot adds a short `task done` note here for each finished task in tasks/.
 - Original account databases matched their backups. Native gameplay remains untested; Windows denied the automatic normal-launch attempt, so the owner must launch normally.
 - No canonical STATE.md facts changed; no credentials, personal data or Bridge Bot tasks recorded.
 - Completed a read-only performance comparison. Logs show texture-streaming stalls and a later render-scale change; sustained battle FPS regression has not been isolated. No game settings or saves were modified.
+- Added and installed an optional Beginner ground-AI preset through the controlled package installer, with automatic resource backups. Added visibility/range/reaction limits and reduced aiming precision; existing maximum-difficulty server rules remain unchanged.
+- Nine focused backend tests and native policy boundary checks passed. Installed members and manifest hashes matched the reviewed build; all save files matched their preinstallation hashes. Windows denied normal automatic launch, so battle behavior still requires owner testing.
