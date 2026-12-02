@@ -11,12 +11,6 @@ Bridge Bot adds a short `task done` note here for each finished task in tasks/.
 ## 2026-11-30 — <chatgpt>
 
 - Read AGENTS.md, STATE.md and HANDOFF.md before work.
-- No canonical STATE.md facts changed in this session.
-- No task submitted to Bridge Bot; no credentials or personal task details recorded.
-
-## 2026-11-30 — <chatgpt>
-
-- Read AGENTS.md, STATE.md and HANDOFF.md before work.
 - Completed a local read-only preflight; no canonical STATE.md facts changed.
 - Local installation is paused until an unfinished session is closed normally by the owner. No game/save changes applied.
 - No credentials, personal task details or Bridge Bot tasks recorded.
@@ -48,3 +42,9 @@ Bridge Bot adds a short `task done` note here for each finished task in tasks/.
 - Nine focused backend tests and native policy boundary checks passed. Installed members and manifest hashes matched the reviewed build; all save files matched their preinstallation hashes. Windows denied normal automatic launch, so battle behavior still requires owner testing.
 - Refined the installed Beginner preset to restore the normal firing controller and nearby awareness, with stable first-shot aim error that reduces after observed shots. Added canopy-aware visual obstruction checks for target selection and firing; concealed contacts cannot use live tracking through those obstructions.
 - Native policy checks and an actual-helper visibility test with mocked engine traces passed. Controlled installation backed up both archives; installed source/manifest hashes matched and all saves retained their preinstallation hashes. Windows again denied normal automatic launch; real battle and map foliage behavior still require owner testing. No canonical STATE.md facts changed.
+## 2026-12-02 — <chatgpt>
+
+- Read AGENTS.md, STATE.md and HANDOFF.md before local mod maintenance. No canonical STATE.md facts changed.
+- Installed the requested Air AI v1.0 package with member-level merges and the controlled native-package installer. Adapted two unsupported loadout API keyword calls for the installed backend; staged propeller/modern sortie checks and 11 focused regressions passed.
+- Verified exact installed members and backups, preserved the Beginner ground controller/menu and currency code, and confirmed all save files retained their preinstallation hashes.
+- The second supplied archive contains download links only; the actual Teammates AI payload is missing. Requested the real ZIP while completing the available installation. Browser access is unavailable and Windows denied normal automatic launch; native gameplay remains unverified.
