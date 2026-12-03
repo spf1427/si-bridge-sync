@@ -10,13 +10,6 @@ Bridge Bot adds a short `task done` note here for each finished task in tasks/.
 
 ## 2026-11-30 — <chatgpt>
 
-- Read AGENTS.md, STATE.md and HANDOFF.md before work.
-- Completed a local read-only preflight; no canonical STATE.md facts changed.
-- Local installation is paused until an unfinished session is closed normally by the owner. No game/save changes applied.
-- No credentials, personal task details or Bridge Bot tasks recorded.
-
-## 2026-11-30 — <chatgpt>
-
 - Read AGENTS.md, STATE.md and HANDOFF.md before local maintenance.
 - Resumed local execution successfully. Completed a backed-up local repair and verified preservation of unrelated state.
 - Three focused installation regressions passed, including interrupted-state preservation and rollback.
@@ -103,3 +96,10 @@ Bridge Bot adds a short `task done` note here for each finished task in tasks/.
 - Controller now identifies units by unitClassName and accepts controlled surviving Enterprise wingmen when the native flight-head index helper returns no match. Added bounded native battle diagnostics for state creation, activation, control handoffs and submitted orders. Submitted orders do not prove native acceptance or successful motion. Native gameplay and native compilation of this new revision remain unverified.
 - Controlled resource backup: work/carrier-yamato-20261203-000143. Verified every GUI/game/ACES payload, exactly two GUI/one game/seven Enterprise ship-aircraft members changed, matching mod fingerprint, all 3,322 saves unchanged and three inspected original Steam archives unchanged. Exact typed data comparison confirmed gun mounts, ammunition capacities, ShipPhys, armour and DamageParts unchanged. Eighteen deployment/package regressions, actual policy execution, full-controller contract execution (distinct actor/class names and head-only lookup miss) and source syntax parsing passed.
 - Native UI access remains unavailable (native pipe missing). Prior automatic startup was denied local socket access; do not bypass these restrictions. A fresh normal launch, squadron launch and return to carrier are needed to collect the new runtime diagnostics and test physical following/manual gunfire/handoff attacks. No canonical STATE.md facts changed.
+
+## 2026-12-03 — <chatgpt>
+
+- Native v1.1.3 log showed Unit.unitClassName is not exposed; reverted to the previously compiling Unit.name property. A separate native error showed Enterprise requested Baltimore default weapon preset, missing from the native carrier preset list. Installed v1.1.4 preset compatibility name pointing to Enterprise's own default preset (no cruiser guns copied). Staging: work/carrier-preset-fix-20261203; backup: work/carrier-yamato-20261203-001909. The owner subsequently confirmed cannons work. Preserve this gun fix and the request for manual or AI gun control.
+- New native log 2026_12_03_09_23_41__7124.clog confirms successful escort-module loading, aircraft control tracking and submitted native escort orders. Owner reports every AI support plane flies straight and fails to follow. Submitted orders do not establish native acceptance or active flight AI. No proven root cause yet.
+- Installed a script-only candidate flight initialization repair: delayed per-aircraft initialization uses existing unitSetProperties with aiEnabled=true, followLeader=true and cannotShoot=false for the three dedicated Enterprise support aliases. Resolves each native mission actor through an ECS query after spawning, requests initialization, invalidates cached escort targets and resubmits orders. Native player input priority and physical following still require playtesting; activation-request logs are not acknowledgements.
+- Staging/receipt: work/carrier-flight-ai-20261203. Controlled backup: work/carrier-flight-ai-20261203-095854. Builder: tools/carrier_prototype/flight_ai.py; installer/full verification: install_flight_ai.py. Current repair_runtime.py forwards to this script-only builder to avoid reinstalling vehicle changes. Exact changed scope: one game script, zero GUI members; all 1,281 game and 3,329 GUI payloads verified. Vehicle archive, executable and all 3,324 saves unchanged. Full controller contract, actual target policy execution and full source syntax parsing passed. Native compilation and gameplay of this revision remain unverified; normal client startup is required because automated native UI/local socket access was previously unavailable. No canonical STATE.md changes.
