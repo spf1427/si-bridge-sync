@@ -8,18 +8,6 @@ Bridge Bot adds a short `task done` note here for each finished task in tasks/.
 
 ---
 
-## 2026-12-01 — <chatgpt>
-
-- Read AGENTS.md, STATE.md and HANDOFF.md before local upgrade work.
-- Applied the requested local upgrade with the verified official package manager after backing up account data and preparing original donor files. Retained automatic recovery points and retired legacy addon-only files.
-- Recreated an inaccessible generated cache; bundled packages initialized without errors. Preserved account-specific currency compatibility; 46 focused tests and an isolated account migration check passed.
-- Original account databases matched their backups. Native gameplay remains untested; Windows denied the automatic normal-launch attempt, so the owner must launch normally.
-- No canonical STATE.md facts changed; no credentials, personal data or Bridge Bot tasks recorded.
-- Completed a read-only performance comparison. Logs show texture-streaming stalls and a later render-scale change; sustained battle FPS regression has not been isolated. No game settings or saves were modified.
-- Added and installed an optional Beginner ground-AI preset through the controlled package installer, with automatic resource backups. Added visibility/range/reaction limits and reduced aiming precision; existing maximum-difficulty server rules remain unchanged.
-- Nine focused backend tests and native policy boundary checks passed. Installed members and manifest hashes matched the reviewed build; all save files matched their preinstallation hashes. Windows denied normal automatic launch, so battle behavior still requires owner testing.
-- Refined the installed Beginner preset to restore the normal firing controller and nearby awareness, with stable first-shot aim error that reduces after observed shots. Added canopy-aware visual obstruction checks for target selection and firing; concealed contacts cannot use live tracking through those obstructions.
-- Native policy checks and an actual-helper visibility test with mocked engine traces passed. Controlled installation backed up both archives; installed source/manifest hashes matched and all saves retained their preinstallation hashes. Windows again denied normal automatic launch; real battle and map foliage behavior still require owner testing. No canonical STATE.md facts changed.
 ## 2026-12-02 — <chatgpt>
 
 - Read AGENTS.md, STATE.md and HANDOFF.md before local mod maintenance. No canonical STATE.md facts changed.
@@ -182,3 +170,14 @@ Bridge Bot adds a short `task done` note here for each finished task in tasks/.
 - SDK adapter tests passed actual arbitration across three roles, friendly/neutral rejection, player exclusion, 100 duplicate ticks, exhaustion, target death/team change/time window, near/far rejoin and recall/recovery. Production ammo calculations passed with native enumeration adapted. All seven controller variants parsed and every staged GUI3338/game1281 payload verified.
 - All3383 pinned active resource/executable/manifest/mod/save/source/config files matched after development; active M1.3 unchanged. No gameplay launched. Native host compilation, actual attack acceptance, weapon release and cancellation/rejoin remain unverified. No reliable aircraft release event established; automatic mirroring of the player's bombing action is explicitly not implemented. Explicit selected-target initiation is the staged fallback, not a certified engine fix.
 - Stop pending M1.3 player verification and explicit installation approval; do not install these packages automatically.
+
+## 2026-12-04 — <chatgpt>
+
+- Prepared Milestone 1.3.1 only in work/carrier-m131-staged-20261204. NOT installed. No launcher, game, installation or deployment scripts executed. Active files and all isolated 1.4–1.6 packages preserved; no canonical STATE.md changes.
+- Latest native gameplay log confirms the installed carrier controller never loaded: typed EventUnitDelayedStatusChanged handler incorrectly also supplied on_event, rejected by host ECS annotation finalization. Missing command templates follow. Earlier parser/mocked tests missed host registration. Candidate removes annotation conflict and restricts fresh formation placement to synchronous activation; recovered launches use one existing-group batch.
+- Native executable inspection corrects earlier claims: support descriptor formation/distance fields are consumed; groupFormation spacing is model-scaled. Support order mapping is point0/attack1/hunt2/defend3/orbit4/rtb5. Earlier value4-as-return descriptions were wrong.
+- Enterprise U/HUD return now uses existing command30 and native setControlledUnit, captures old aircraft heading/altitude/position/speed and retains aircraft leader. Native point/unitMoveTo continuation requests level cruise; no aircraft transform, velocity, creation or destruction in handoff. Explicit recall takes priority; Enterprise recall uses ordinary moving-target navigation and retains the existing500m logical same-entity deck recovery.
+- Unexpected near-carrier relocation remains UNRESOLVED: latest failed module could not execute custom deck recovery; no before/after gameplay coordinates or identity evidence. Native proximity lifecycle is possible but unproven. Added bounded activation/actual-spawn/command/cruise/position/lifecycle/recovery diagnostics. Physical carrier touchdown in this offline implementation remains unverified; logical recovery is not physical landing.
+- Production formation/recovery, complete Enterprise/Japanese controller, cruise continuation/recall priority, GUI function adapters and bounded observer contracts passed; full source syntax and staged3338GUI/1281game payload integrity passed. These are not host compilation or gameplay tests.360 mock seconds at fixed position are not actual sustained flight. First visible V, smooth dive/turn levelling,20native cycles and5minflight require approved playtest.
+- Full15771-file audit unchanged; final5290 protected-boundary recheck unchanged. Exactly one GUI and one game member differ in candidate; rollback archives, plan, tests, evidence and reports included. All seven old combat variants require rebase for annotation, native order mapping, retained leader and cruise/combat arbitration; none altered or installed.
+- Stop pending explicit installation approval for1.3.1 only. Do not treat candidate as gameplay accepted or automatically install1.4–1.6.
