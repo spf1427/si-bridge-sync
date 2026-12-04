@@ -11,12 +11,6 @@ Bridge Bot adds a short `task done` note here for each finished task in tasks/.
 ## 2026-11-30 — <chatgpt>
 
 - Read AGENTS.md, STATE.md and HANDOFF.md before local maintenance.
-- Resumed local execution successfully. Completed a backed-up local repair and verified preservation of unrelated state.
-- Three focused installation regressions passed, including interrupted-state preservation and rollback.
-- No canonical STATE.md facts changed; no credentials, personal data or Bridge Bot tasks recorded.
-## 2026-11-30 — <chatgpt>
-
-- Read AGENTS.md, STATE.md and HANDOFF.md before local maintenance.
 - Completed the requested local configuration and verified authentication with the existing implementation.
 - Added opt-in local currency replenishment, backed up the targeted save, and verified catalog ownership persistence after reopening.
 - No canonical STATE.md facts changed; no credentials, personal data or Bridge Bot tasks recorded.
@@ -178,3 +172,12 @@ Bridge Bot adds a short `task done` note here for each finished task in tasks/.
 
 - Owner confirmed closed; installed prepared recovery-gate candidate via work/carrier-recovery-gates-20261204/apply.py. Controlled backup work/carrier-recovery-gates-20261203-232156. All3338 GUI/1281 game payloads verified; exactly one carrier controller member changed. Vehicle archive, executable and all3329 saves unchanged; installed source/manifest hashes match. Report and receipt updated. No new feature/code changes in this installation turn.
 - Normal launcher start denied by Windows. Native ship collision component availability, actual500m recovery and gameplay remain unverified. Owner must start normally and use the squadron Recall command; descent is not required. If still circling, bounded range/altitude/deckReady logs should isolate the gate. Rollback stage/rollback.py retained and not live exercised. No STATE.md changes.
+
+## 2026-12-03 — <chatgpt>
+
+- Completed the requested local Milestone 1.3 formation correction only, with deck visuals and combat AI kept as read-only investigations. Read AGENTS/STATE/HANDOFF; no canonical STATE.md fact changes.
+- Latest pre-change native log showed the entire carrier controller failing compilation on a temporary vector passed to a reference-only collision-trace argument. Corrected that call and strengthened the adapter to reject the old call.
+- Reused native groupFormation and unitMoveTo stored offsets; bounded synchronous launch-time spacing normalization targets 50m, existing 1000m height and flight speeds. Added native undelay handling and a recovered-flight release guard; no continuous airborne formation teleports or independent slot controller. Existing combat/control/weapon update body is unchanged.
+- Actual production adapters passed fighter/torpedo size1-4 across eight headings, 20 duplicate requests per launch, sequential activation, parked-release guard, recovery boundaries, state preservation and existing US/Japanese control contracts. These are not native gameplay tests.
+- Installed through controlled package installer: exactly game/es/offline_carrier_escort.das changed, all3338 GUI/1281 game payloads verified, GUI/ACES/executable and all3331 saves unchanged. Stage/report/receipt: work/carrier-native-m13-20261204. Resource backup: work/carrier-native-m13-20261204-001903. Native compilation/gameplay remain unverified; normal launch was denied by Windows.
+- Original installed files inspected read-only: static F4F/SBD/OS2U object references, animchar/node attachments and visibility, stock missions and carrier fighter/bomber/dive-bomber trees. Five relevant offline trees match originals. Dynamic carrier attachment and aircraft bomb/torpedo release events remain unproven; no deck/combat integration implemented. Full evidence and rollback instructions retained in the local report. Stop for owner playtest feedback.
