@@ -8,15 +8,6 @@ Bridge Bot adds a short `task done` note here for each finished task in tasks/.
 
 ---
 
-## 2026-11-30 — <chatgpt>
-
-- Read AGENTS.md, STATE.md and HANDOFF.md before local maintenance.
-- Completed the requested local configuration and verified authentication with the existing implementation.
-- Added opt-in local currency replenishment, backed up the targeted save, and verified catalog ownership persistence after reopening.
-- No canonical STATE.md facts changed; no credentials, personal data or Bridge Bot tasks recorded.
-- Verified the requested local mod package and merged currency compatibility; isolated persistence and economy checks passed. Original saves were preserved; native gameplay remains untested.
-- Replaced the earlier local mod with the requested integration bundle after backing up affected files. Verified launcher hashes and isolated account compatibility; all saved database contents matched their backups. Native gameplay was not launched.
-
 ## 2026-12-01 — <chatgpt>
 
 - Read AGENTS.md, STATE.md and HANDOFF.md before local upgrade work.
@@ -181,3 +172,13 @@ Bridge Bot adds a short `task done` note here for each finished task in tasks/.
 - Actual production adapters passed fighter/torpedo size1-4 across eight headings, 20 duplicate requests per launch, sequential activation, parked-release guard, recovery boundaries, state preservation and existing US/Japanese control contracts. These are not native gameplay tests.
 - Installed through controlled package installer: exactly game/es/offline_carrier_escort.das changed, all3338 GUI/1281 game payloads verified, GUI/ACES/executable and all3331 saves unchanged. Stage/report/receipt: work/carrier-native-m13-20261204. Resource backup: work/carrier-native-m13-20261204-001903. Native compilation/gameplay remain unverified; normal launch was denied by Windows.
 - Original installed files inspected read-only: static F4F/SBD/OS2U object references, animchar/node attachments and visibility, stock missions and carrier fighter/bomber/dive-bomber trees. Five relevant offline trees match originals. Dynamic carrier attachment and aircraft bomb/torpedo release events remain unproven; no deck/combat integration implemented. Full evidence and rollback instructions retained in the local report. Stop for owner playtest feedback.
+
+## 2026-12-04 — <chatgpt>
+
+- Read AGENTS/STATE/HANDOFF. Developed carrier combat milestones 1.4–1.6 only in work/carrier-combat-staged-20261204. No installation/deployment scripts executed and no active source/config edits. No STATE.md facts changed.
+- Staged native selected-target combat arbitration for fighter, dive-bomber and torpedo roles, using existing unitAttackTarget, selected-target/army/category bindings, inventory ammo helper and native support defend/RTB orders. Player aircraft excluded; explicit attack objects need matching live stores. Native AI retains flight and weapon control.
+- Added role state arbitration before ordinary follow/hunt, explicit disengage/rejoin, duplicate guards and recall/recovery priority. Existing M1.3 launch/recovery source blocks retained exactly. HUD uses the existing scoped carrier command bridge and native-style items; no new window or keybindings.
+- Seven independently built capability selections: m14, m15, m16, combination-3/5/6, combined. Each is based on captured M1.3, with one GUI and one game member changed. They must not be stacked blindly; select the appropriate combination. Baseline resource copies, plans, source overlays, hashes, individual reports and combined report retained for future approved install/rollback.
+- SDK adapter tests passed actual arbitration across three roles, friendly/neutral rejection, player exclusion, 100 duplicate ticks, exhaustion, target death/team change/time window, near/far rejoin and recall/recovery. Production ammo calculations passed with native enumeration adapted. All seven controller variants parsed and every staged GUI3338/game1281 payload verified.
+- All3383 pinned active resource/executable/manifest/mod/save/source/config files matched after development; active M1.3 unchanged. No gameplay launched. Native host compilation, actual attack acceptance, weapon release and cancellation/rejoin remain unverified. No reliable aircraft release event established; automatic mirroring of the player's bombing action is explicitly not implemented. Explicit selected-target initiation is the staged fallback, not a certified engine fix.
+- Stop pending M1.3 player verification and explicit installation approval; do not install these packages automatically.
