@@ -10,13 +10,6 @@ Bridge Bot adds a short `task done` note here for each finished task in tasks/.
 
 ## 2026-12-04 — <chatgpt>
 
-- Owner requested removal of unnecessary carrier UI, specifically Esc-menu carrier controls. Removed the redundant Carrier commands button definition, flight-menu listing and its callback. Kept in-battle commands/keybindings, carrier trial entry points and gameplay code unchanged. No speculative removal of other functionality.
-- Installed this narrow cleanup through tools/install_client_packages.py. Stage/receipt work/carrier-esc-cleanup-20261204; backup work/carrier-esc-cleanup-20261204-110132. Verified all3338GUI members; exactly three flightmenu scripts changed and removed symbols have no remaining GUI source references.
-- Game archive byte-identical to installed1.3.1. Vehicle archive, executable,3331saves and82isolatedcombatpackagefiles unchanged. No1.4–1.6installation or aircraft/control/formation/recall changes.
-- Normal launcher start attempted; Windows access denied. Actual Esc-menu rendering remains unverified; player should restart normally. No STATE.md fact changes. Stop after UI cleanup.
-
-## 2026-12-04 — <chatgpt>
-
 - Read AGENTS/STATE/HANDOFF. Built the requested carrier 2.0 reconstruction candidate only in work/carrier-m20-20261204; no active game edits, launcher/game execution, installation or deployment. No canonical STATE changes.
 - Backed up 72 implementation/resource/source files and pinned 3414 protected files. Final verification unchanged, including 3331 saves, 82 isolated combat-package files and executable. Original mission/cockpit inputs read-only.
 - Latest real 1.3.1 log shows invalid p3 target/lookat parameters to native unitMoveTo, actual column coordinates and an unfinished fourth native activation despite V-initialized logging. Per-role heads/flags cannot represent independent same-role waves. Native delayed state and later reused-UID support respawn documented; exact instantaneous near-carrier relocation remains unresolved.
@@ -60,3 +53,14 @@ Bridge Bot adds a short `task done` note here for each finished task in tasks/.
 - All final SDK production-body adapters pass core 20 U roundtrips, three waves, late/rejected control, return priority, invalid/column/legacy cases plus each enabled combat role. Native/ECS/physics explicitly mocked. GUI render/click adapters pass37/59/63/67/59/59checks. Source syntax/dependency, ammo formula, role masks, full archive payload/source pins and cross-variant compatibility pass. No 2.1 native host or gameplay verified.
 - Final hashes verify27baseline and3414protectedfiles unchanged, including3331saves and82oldisolatedcombatfiles. Original AI research archive pins unchanged. Six individual candidate ZIPs plus full report/native/architecture/manual/install/compatibility documents. Full all-checkpoint bundle SHA256822f6408be3f67bf4596e857088d3cc452f119f3ddb23be2cbe721ffb2759812; A-spawning ZIP SHA25604ce0dd119a8a22ce880a6e7fd66a9d898ed2578790a266cae06fe8e164746d3. Full unrelated game log excluded.
 - Future approval-gated installer/rollback helper is AST-checked only, NOT executed. Stop for review and separately approved A-r2 installation/native startup and first-frame V playtest before combat approval. Existing 2.0 installation approval does not authorize 2.1.
+
+## 2026-12-04 — <chatgpt>
+
+- Owner said Install after staged2.1 delivery. Installed only recommended stage-a-r2 spawning/command correction; all combat variants remain staged/uninstalled. No gameplay feature/source changes in this pass. Read repository AGENTS/STATE/HANDOFF and local project AGENTS; no canonical STATE changes.
+- Verified approved A ZIP SHA25604ce0dd119a8a22ce880a6e7fd66a9d898ed2578790a266cae06fe8e164746d3 and exact helper/baseline/checkpoint/plan/source/resource bytes against it. Game/launcher absent; captured fresh3331-save inventory.
+- Ran reviewed future_install.py --checkpoint stage-a-r2 --install --owner-approved through existing controlled tools/install_client_packages.py. Backup work/carrier21-stage-a-r2-20261204-152831; receipt work/carrier-m21-20261204/last-install.json; installation verification/report/audit work/carrier-m21-approved-20261204.
+- Post-install verified every GUI3338/game1288 payload digest and exactly1GUI/7game reviewed changes, all unrelated payloads identical. Installed GUI SHA2567f258bd3fe06a3bbc1426877349b383ff2e974822ab26185de7960442b059ae7; game SHA2564e9b2d67cb2f21ca8f6d51709cc42cd402e90479646b04990a6411a22af07f7c. Manifest changed only GUI/game hashes.
+- All3331current save files unchanged. Native ACES/character archives, existing carrier/aircraft configurations, old2.0sources/mod registry, executable and82oldcombatfiles preserved. No1.4–1.6 or2.1combat installation.
+- Attempted normal WarThunderOffline.exe startup. Windows returned WinError740, operation requires elevation; no automatic elevation/bypass or direct-client alternative attempted. Owner must open normal launcher. Native host compilation, actual spawning/V, U flight/control/camera, cockpit and landing/recovery remain unverified.
+- Installation-2.1-A.md and Installation-2.1-A-Audit.zip record approved installed state and guarded rollback to preceding2.0 resources/manifest. Audit SHA256710bb0dcb98ed973c279fb9109662f3bc277416c02e3456c3cca305097460c70. Original staged reports remain historical; only A is now installed.
+- Stop after installation. First playtest: fresh Enterprise battle, Launch Fighters, first visible formation, U to ship and U to same leader. Do not install combat variants before core native acceptance.
