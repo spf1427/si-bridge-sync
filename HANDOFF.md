@@ -8,15 +8,6 @@ Bridge Bot adds a short `task done` note here for each finished task in tasks/.
 
 ---
 
-## 2026-12-03 — <chatgpt>
-
-- Completed the requested local Milestone 1.3 formation correction only, with deck visuals and combat AI kept as read-only investigations. Read AGENTS/STATE/HANDOFF; no canonical STATE.md fact changes.
-- Latest pre-change native log showed the entire carrier controller failing compilation on a temporary vector passed to a reference-only collision-trace argument. Corrected that call and strengthened the adapter to reject the old call.
-- Reused native groupFormation and unitMoveTo stored offsets; bounded synchronous launch-time spacing normalization targets 50m, existing 1000m height and flight speeds. Added native undelay handling and a recovered-flight release guard; no continuous airborne formation teleports or independent slot controller. Existing combat/control/weapon update body is unchanged.
-- Actual production adapters passed fighter/torpedo size1-4 across eight headings, 20 duplicate requests per launch, sequential activation, parked-release guard, recovery boundaries, state preservation and existing US/Japanese control contracts. These are not native gameplay tests.
-- Installed through controlled package installer: exactly game/es/offline_carrier_escort.das changed, all3338 GUI/1281 game payloads verified, GUI/ACES/executable and all3331 saves unchanged. Stage/report/receipt: work/carrier-native-m13-20261204. Resource backup: work/carrier-native-m13-20261204-001903. Native compilation/gameplay remain unverified; normal launch was denied by Windows.
-- Original installed files inspected read-only: static F4F/SBD/OS2U object references, animchar/node attachments and visibility, stock missions and carrier fighter/bomber/dive-bomber trees. Five relevant offline trees match originals. Dynamic carrier attachment and aircraft bomb/torpedo release events remain unproven; no deck/combat integration implemented. Full evidence and rollback instructions retained in the local report. Stop for owner playtest feedback.
-
 ## 2026-12-04 — <chatgpt>
 
 - Read AGENTS/STATE/HANDOFF. Developed carrier combat milestones 1.4–1.6 only in work/carrier-combat-staged-20261204. No installation/deployment scripts executed and no active source/config edits. No STATE.md facts changed.
@@ -51,3 +42,15 @@ Bridge Bot adds a short `task done` note here for each finished task in tasks/.
 - Installed this narrow cleanup through tools/install_client_packages.py. Stage/receipt work/carrier-esc-cleanup-20261204; backup work/carrier-esc-cleanup-20261204-110132. Verified all3338GUI members; exactly three flightmenu scripts changed and removed symbols have no remaining GUI source references.
 - Game archive byte-identical to installed1.3.1. Vehicle archive, executable,3331saves and82isolatedcombatpackagefiles unchanged. No1.4–1.6installation or aircraft/control/formation/recall changes.
 - Normal launcher start attempted; Windows access denied. Actual Esc-menu rendering remains unverified; player should restart normally. No STATE.md fact changes. Stop after UI cleanup.
+
+## 2026-12-04 — <chatgpt>
+
+- Read AGENTS/STATE/HANDOFF. Built the requested carrier 2.0 reconstruction candidate only in work/carrier-m20-20261204; no active game edits, launcher/game execution, installation or deployment. No canonical STATE changes.
+- Backed up 72 implementation/resource/source files and pinned 3414 protected files. Final verification unchanged, including 3331 saves, 82 isolated combat-package files and executable. Original mission/cockpit inputs read-only.
+- Latest real 1.3.1 log shows invalid p3 target/lookat parameters to native unitMoveTo, actual column coordinates and an unfinished fourth native activation despite V-initialized logging. Per-role heads/flags cannot represent independent same-role waves. Native delayed state and later reused-UID support respawn documented; exact instantaneous near-carrier relocation remains unresolved.
+- Clean four-module ECS replacement uses individual native aircraft creation, per-squadron/member identity, initial 50m V offsets at carrier+1000m, actual-coordinate rejection gate, native named actor follow offsets and typed native waypoint continuation. No flight transform correction, support-pool spawning or proximity recovery.
+- One acknowledged asynchronous native ownership transaction handles U without implicit recall; pending/late acknowledgement, timeout and recall priority tested in adapters. Explicit recall targets current flight or all active waves of a role and submits native landing. Landing requested is not touchdown/recovered; no repair/refuel/rearm or recovered-flight reuse claimed.
+- Retired legacy controller entry/common policy modules, GUI callbacks/command-window hook and support launch descriptors in candidate only. General player deck-spawn bridge, existing assets, mission configurations and ship gun data retained. Old 1.4–1.6 packages untouched/uninstalled and incompatible until ported to new records.
+- Production manager bodies passed SDK tests with explicit native/ECS mocks: independent waves, 20 adapted U handoffs, asynchronous control/late timeout, recall override, invalid/native column rejection, leader loss, state retention, capacity and fixed-position 360 simulated seconds. GUI 15 adapted checks and four-file syntax parse passed. Native host compilation/gameplay/cockpit/physical landing/FPS remain UNVERIFIED.
+- Verified every candidate payload: GUI3338 with5 reviewed changes, game1285 with7, ACES26063 with3; unrelated payloads identical and no active legacy controller source in candidate. Runtime checker rejects old native log and SDK stdout as new gameplay evidence.
+- Staged Carrier-2.0-Staged-Candidate.zip includes source, reviewed archives, baseline, diagnostics, research, reports and manual/rollback instructions; SHA256 76f4b791740ff3abb7e633f999dcec9b8f982de13b95feeeba89e7a943d62993. Full gameplay log excluded. Future approval-guarded transaction script NOT executed. Stop for review and separately approved native playtest installation.
