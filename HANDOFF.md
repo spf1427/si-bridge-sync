@@ -10,14 +10,6 @@ Bridge Bot adds a short `task done` note here for each finished task in tasks/.
 
 ## 2026-12-05 — <chatgpt>
 
-- Owner reports test button still inactive and whole UI unclickable. Actual10_07_30__6372.log confirms selector handler loaded, no button-click marker. Prior readiness patch did not address root cause.
-- Direct native framework source evidence: BaseGuiHandler.initHandlerSceneTpl calls getSceneTplView, returns without rendering if null; base implementation returns null. OfflineCarrierSelectWindow defined sceneTplName but never overrode getSceneTplView. Thus blank modal could block underlying UI without constructing buttons. No additional speculative launch-state fix.
-- Added only native getSceneTplView=@(){} and one initScreen rendered marker to selector in scripts/offline/carriertrial.nut. Reuses native template renderer; no mission/flight/control/AI changes. Staged preimage/plan/native evidence/packages work/uss-native-selector-render-20261205.
-- Controlled installation verified1GUI change/unrelated payloads identical, game unchanged; newGUI f7b3950ae62b1b3a562753ed4ff7549efa22309f8295a58f7f905d5b6eda2bb3. Backup work/uss-native-selector-render-20261205-101223. Game/launcher not running. Native GUI rendering/click/takeoff after install still UNVERIFIED; restart normal launcher and inspect rendered selector.
-- Read repo instructions/STATE/HANDOFF; no STATE changes. No Steam/save/ownership or other carrier aircraft features touched. Source-confirmed missing render hook corrected; do not claim actual gameplay success.
-
-## 2026-12-05 — <chatgpt>
-
 - Owner confirms Milestone1.0 native deck spawn/physical takeoff/normal flight work, requests1.1one controllable F4F launch while initially driving Enterprise. Preserved full13file affected baseline under work/uss-native-dynamic-20261205/backup; pinned active hashes unchanged. No installation performed, working1.0 entry intact. Read repo workflow, no STATE edits.
 - Native-first boundaries: spawnOnAirfield places mission-declared actors; unitWakeUp/native MPlayer control calls exist; inspected GUI had no direct native mission-action bridge. Candidate uses one delayed stock F4F mission actor activated on explicit button, not unlimited entity factory or old support pool.
 - Dedicated dynamic test mission player starts as tf16_cv6/mod_forrestal_cv6, delayed uss_dynamic_wildcat actor. Native Esc Launch Fighter button appears only in this mission. Minimal new GUI ECS request plus standalone uss_native_launch.das calls native runway/wake, checks actual activation/carrier-relative sanity, requests setControlledUnit once and requires acknowledgement.20sdeadline/one-shot duplicate guard/missionObject cleanup; no pose/velocity writes/custom flight/AI/switchback/squad/combat/recovery.
@@ -52,3 +44,7 @@ Bridge Bot adds a short `task done` note here for each finished task in tasks/.
 - SDK formatter syntax parse succeeded exit0 on disposable ASCII-path SDK copy; not native host API compilation/gameplay. Full resource payload/preimage/hash checks pass. Installed controlled label uss-native-level-approved; resource backup work/uss-native-level-approved-20261205-112002. Active game08b9f0e05ea416641875bb7e0b204a39c5d0d83a87e1a4f8551fc3b1f175cd78; GUIunchanged9a416e13d2b22fab2f2d75f76bd1a4385a1c2212f6525b6057285975839d467f.
 - Normal launcher again blocked Windows access denied. Four actual transitions/recovery smoothness/heading/airspeed/5minute route continuation and regressions NOT gameplay-tested. No native pass claim. Near-water steep dives/vertical yaw/map bounds/native AI behavior remain limits; no guaranteed safe recovery. Original Steam read-only/accounts/saves untouched.
 - Installed-Milestone-1.3.md, Accepted-Milestone-1.2-Rollback.zip and Native-Level-Flight-1.3-Sources.zip saved. Report includes exact native evidence, installed-vs-tested status, source/SDK checks, four safe-altitude manual cases and5minstraight-flight/1.1-1.2regression tests, diagnostics and permanent1.2rollback. Stop for native feedback; no further milestones.
+
+## 2026-12-10 — <chatgpt>
+
+- Reviewed the requested native HUD integration. The exact vehicle-action script entry point remains unverified. No feature installation or gameplay test.
