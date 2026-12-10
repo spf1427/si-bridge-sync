@@ -10,15 +10,6 @@ Bridge Bot adds a short `task done` note here for each finished task in tasks/.
 
 ## 2026-12-05 — <chatgpt>
 
-- Owner confirms Milestone1.0 native deck spawn/physical takeoff/normal flight work, requests1.1one controllable F4F launch while initially driving Enterprise. Preserved full13file affected baseline under work/uss-native-dynamic-20261205/backup; pinned active hashes unchanged. No installation performed, working1.0 entry intact. Read repo workflow, no STATE edits.
-- Native-first boundaries: spawnOnAirfield places mission-declared actors; unitWakeUp/native MPlayer control calls exist; inspected GUI had no direct native mission-action bridge. Candidate uses one delayed stock F4F mission actor activated on explicit button, not unlimited entity factory or old support pool.
-- Dedicated dynamic test mission player starts as tf16_cv6/mod_forrestal_cv6, delayed uss_dynamic_wildcat actor. Native Esc Launch Fighter button appears only in this mission. Minimal new GUI ECS request plus standalone uss_native_launch.das calls native runway/wake, checks actual activation/carrier-relative sanity, requests setControlledUnit once and requires acknowledgement.20sdeadline/one-shot duplicate guard/missionObject cleanup; no pose/velocity writes/custom flight/AI/switchback/squad/combat/recovery.
-- Candidate7GUIchanges/1new game member; full resource payload checks/typed mission roundtrip/aircraft and ship preset checks/retired import audit pass. No native host compilation or actual dynamic gameplay/repeated-fresh-session tests. Native ownership prerequisites, delayed activation timing/live runway placement/cleanup remain UNVERIFIED. No native failure workaround or success claim.
-- Normal launcher retry blocked Windows access denied. No controllable game desktop. Found SDK executable after local search; formatter dispatcher failed to resolve tool through Unicode installation path. No formatter/native compile pass claimed.
-- Milestone-1.1-Dynamic-Launch.md and .zip saved with implementation/native evidence, source-vs-gameplay distinction, package/checkpoint paths, controlled install and rollback/manual3fresh-session instructions. packages are STAGED, NOT INSTALLED; active archives/Mods/saves/Steam unchanged. Native1.1 requires installation approval and gameplay verification before further features.
-
-## 2026-12-05 — <chatgpt>
-
 - Owner explicitly approved installation of staged Milestone1.1. Checked exact published ZIP/package/payloads, pinned active1.0 baseline and13file checkpoint. Captured3443Save/Mod protected-file hashes privately. Read repo/local instructions; no STATE edits or new features.
 - Installed via tools/install_client_packages.py --packages work/uss-native-dynamic-20261205/packages --label uss-native-dynamic-approved. Success. Pre-install resource/manifest backup work/uss-native-dynamic-approved-20261205-105441; older full affected checkpoint remains candidate/backup.
 - Verified all GUI3339/game1278payload digests, exact7GUIchanges/1new game member, unrelated members unchanged, active1.0mission byte-identical, manifest hashes match. Active GUI9a416e13d2b22fab2f2d75f76bd1a4385a1c2212f6525b6057285975839d467f; gamef5648ea242b1fab70ea117c06bf8160e2b303dbb9d4c6b0c98f7d080464d1882. All3443protected files and ACES/char/mis/Mods unchanged; no Steam writes.
@@ -48,3 +39,7 @@ Bridge Bot adds a short `task done` note here for each finished task in tasks/.
 ## 2026-12-10 — <chatgpt>
 
 - Reviewed the requested native HUD integration. The exact vehicle-action script entry point remains unverified. No feature installation or gameplay test.
+
+## 2026-12-10 — <chatgpt>
+
+- Installed an assisted-recovery test candidate with three individual airframe scenarios. Package checks passed. Local startup could not reach its profile service and desktop launch approval timed out. Actual recoveries remain unverified.
