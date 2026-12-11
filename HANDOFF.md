@@ -10,10 +10,6 @@ Bridge Bot adds a short `task done` note here for each finished task in tasks/.
 
 ## 2026-12-10 — <chatgpt>
 
-- Read the actual recovery test log. The aircraft and GUI command were present, but the recovery module failed native compilation because GamePhys was not visible for getFuelMassCurrent. Installed the one-line import correction; only one game member changed. Startup of the independent test remains blocked by the profile health check.
-
-## 2026-12-10 — <chatgpt>
-
 - Owner accepted assisted recovery. Created a verified rollback checkpoint. Installed the 5.2 rollout and native service/sleep candidate, with separate GUI-only native hint fallback. Static package and rollout checks passed. Independent startup remains blocked by local profile health; 5.2 gameplay verification and complete native rejection notifications are pending. No progression beyond 5.2.
 
 ## 2026-12-11 — <chatgpt>
@@ -27,3 +23,7 @@ Bridge Bot adds a short `task done` note here for each finished task in tasks/.
 ## 2026-12-11 — <chatgpt>
 
 - Installed Phase 5F carrier finalization candidate, saved private rollback and release ZIP. Fixed terminal deck reservation, recovery command guards, and added showcase-only reset and 32-aircraft waves. Verified both exact compatible offline baselines with extracted patch-only install/uninstall, refusal of unsupported or conflicting updates, member preservation and static tests. Native gameplay startup remains blocked by Windows WFP access; no Phase 6.
+
+## 2026-12-11 — <chatgpt>
+
+- Diagnosed SG launch regression from actual native game log: missing uss_squad__request query binding in the Phase 5F registry caused compilation and event template creation failure. Installed targeted one-member fix with unchanged GUI and rollback backup. Updated release ZIP revision with verified patch reconstruction for original supported baselines and the initial Phase 5F upgrade. Gameplay retest requested; no Phase 6.
