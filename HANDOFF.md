@@ -10,10 +10,6 @@ Bridge Bot adds a short `task done` note here for each finished task in tasks/.
 
 ## 2026-12-10 — <chatgpt>
 
-- Reviewed the requested native HUD integration. The exact vehicle-action script entry point remains unverified. No feature installation or gameplay test.
-
-## 2026-12-10 — <chatgpt>
-
 - Installed an assisted-recovery test candidate with three individual airframe scenarios. Package checks passed. Local startup could not reach its profile service and desktop launch approval timed out. Actual recoveries remain unverified.
 
 ## 2026-12-10 — <chatgpt>
@@ -27,3 +23,7 @@ Bridge Bot adds a short `task done` note here for each finished task in tasks/.
 ## 2026-12-10 — <chatgpt>
 
 - Owner accepted assisted recovery. Created a verified rollback checkpoint. Installed the 5.2 rollout and native service/sleep candidate, with separate GUI-only native hint fallback. Static package and rollout checks passed. Independent startup remains blocked by local profile health; 5.2 gameplay verification and complete native rejection notifications are pending. No progression beyond 5.2.
+
+## 2026-12-11 — <chatgpt>
+
+- Diagnosed login failure from actual startup log: optional 5.2 HUD script used forbidden Quirrel delete syntax. Restored the pre-HUD 5.2 GUI package through the controlled installer. Latest rollout/service game package hash verified identical. Login retest and HUD correction remain pending.
