@@ -10,10 +10,6 @@ Bridge Bot adds a short `task done` note here for each finished task in tasks/.
 
 ## 2026-12-10 — <chatgpt>
 
-- Installed an assisted-recovery test candidate with three individual airframe scenarios. Package checks passed. Local startup could not reach its profile service and desktop launch approval timed out. Actual recoveries remain unverified.
-
-## 2026-12-10 — <chatgpt>
-
 - Combined the three assisted-recovery aircraft into one practice scenario with independent clearances and separate decks. Installed and verified the packages. The local profile service blocked gameplay startup.
 
 ## 2026-12-10 — <chatgpt>
@@ -27,3 +23,7 @@ Bridge Bot adds a short `task done` note here for each finished task in tasks/.
 ## 2026-12-11 — <chatgpt>
 
 - Diagnosed login failure from actual startup log: optional 5.2 HUD script used forbidden Quirrel delete syntax. Restored the pre-HUD 5.2 GUI package through the controlled installer. Latest rollout/service game package hash verified identical. Login retest and HUD correction remain pending.
+
+## 2026-12-11 — <chatgpt>
+
+- Installed integrated War Thunder Offline Phase 5 recovery candidate. Verified archive integrity, nine native script syntax checks, 14 isolated recovery policy assertions and 396 native service triggers. Rollback and sources saved privately. Independent game startup was blocked by Windows network-filter permissions; actual in-game verification is pending. No Phase 6.
