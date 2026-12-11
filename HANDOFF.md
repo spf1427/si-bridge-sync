@@ -10,10 +10,6 @@ Bridge Bot adds a short `task done` note here for each finished task in tasks/.
 
 ## 2026-12-10 — <chatgpt>
 
-- Combined the three assisted-recovery aircraft into one practice scenario with independent clearances and separate decks. Installed and verified the packages. The local profile service blocked gameplay startup.
-
-## 2026-12-10 — <chatgpt>
-
 - Read the actual recovery test log. The aircraft and GUI command were present, but the recovery module failed native compilation because GamePhys was not visible for getFuelMassCurrent. Installed the one-line import correction; only one game member changed. Startup of the independent test remains blocked by the profile health check.
 
 ## 2026-12-10 — <chatgpt>
@@ -27,3 +23,7 @@ Bridge Bot adds a short `task done` note here for each finished task in tasks/.
 ## 2026-12-11 — <chatgpt>
 
 - Installed integrated War Thunder Offline Phase 5 recovery candidate. Verified archive integrity, nine native script syntax checks, 14 isolated recovery policy assertions and 396 native service triggers. Rollback and sources saved privately. Independent game startup was blocked by Windows network-filter permissions; actual in-game verification is pending. No Phase 6.
+
+## 2026-12-11 — <chatgpt>
+
+- Installed Phase 5F carrier finalization candidate, saved private rollback and release ZIP. Fixed terminal deck reservation, recovery command guards, and added showcase-only reset and 32-aircraft waves. Verified both exact compatible offline baselines with extracted patch-only install/uninstall, refusal of unsupported or conflicting updates, member preservation and static tests. Native gameplay startup remains blocked by Windows WFP access; no Phase 6.
